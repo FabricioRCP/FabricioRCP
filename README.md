@@ -9,7 +9,9 @@
   <img src="https://komarev.com/ghpvc/?username=FabricioRCP&style=for-the-badge&color=00ff41&label=VISITAS" alt="Visitas"/>
 </p>
 
-## `〉whoami`
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+### `〉whoami`
 
 ```yaml
 nombre:      Fabricio Ricapa
@@ -21,15 +23,20 @@ construyo:   apps Flutter y web que resuelven problemas reales
 lema:        "Autodidacta: si no lo sé, lo aprendo."
 ```
 
-## `〉cat logros.log`
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-| | Logro |
+### `〉cat logros.log`
+
+<a href="https://github.com/FabricioRCP/q-nino-ibm-quantum-hackathon"><img src="assets/quantum.svg" width="100%" alt="Q-Niño — 1er lugar, IBM Quantum Hackathon 2026"/></a>
+
+| | Más logros |
 |:-:|---|
-| 🥇 | **1er lugar, track Algoritmos y Aplicaciones — IBM Quantum Hackathon 2026 (Qiskit Fall Fest)** con *Quantum Action*: **Q-Niño**, prototipo cuántico sobre El Niño en Perú (Grover Adaptive Search + Qiskit) |
 | 🚀 | **AgroLink** seleccionado para **Demo Mode 2026** de UTEC |
 | 📱 | **SILFY** publicada en Google Play: turismo sostenible en San Ignacio, Cajamarca |
 
-## `〉ls -la ./proyectos`
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+### `〉ls -la ./proyectos`
 
 <table>
 <tr>
@@ -82,13 +89,13 @@ Conecta constructoras con maestros de obra verificados (DNI/RUC y evidencia de o
 </tr>
 </table>
 
-## `〉./arsenal.sh --ofensiva`
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+### `〉nmap -sV fabricio`
+
+<img src="assets/nmap.svg" width="100%" alt="Escaneo Nmap animado con mis habilidades"/>
 
 > Curso completo de hacking ético en progreso · práctica solo en laboratorios y CTFs autorizados.
-
-<p>
-<img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=00ff41" alt="Kali Linux"/> <img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge" alt="Nmap"/> <img src="https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=00ff41" alt="Metasploit"/> <img src="https://img.shields.io/badge/OWASP_ZAP-0d1117?style=for-the-badge&logo=owasp&logoColor=00ff41" alt="OWASP ZAP"/> <img src="https://img.shields.io/badge/Nikto-0d1117?style=for-the-badge" alt="Nikto"/> <img src="https://img.shields.io/badge/Gobuster-0d1117?style=for-the-badge" alt="Gobuster"/> <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=00ff41" alt="Wireshark"/> <img src="https://img.shields.io/badge/Hydra-0d1117?style=for-the-badge" alt="Hydra"/> <img src="https://img.shields.io/badge/John_the_Ripper-0d1117?style=for-the-badge" alt="John the Ripper"/> <img src="https://img.shields.io/badge/TryHackMe-0d1117?style=for-the-badge&logo=tryhackme&logoColor=00ff41" alt="TryHackMe"/>
-</p>
 
 <details>
 <summary><b>Ruta de aprendizaje</b></summary>
@@ -105,13 +112,20 @@ Conecta constructoras con maestros de obra verificados (DNI/RUC y evidencia de o
 ```
 </details>
 
-## `〉./arsenal.sh --desarrollo`
+<details>
+<summary><b>Ver todas las tecnologías</b></summary>
+<br>
 
-<p>
+**Ofensiva**<br>
+<img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=00ff41" alt="Kali Linux"/> <img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge" alt="Nmap"/> <img src="https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=00ff41" alt="Metasploit"/> <img src="https://img.shields.io/badge/OWASP_ZAP-0d1117?style=for-the-badge&logo=owasp&logoColor=00ff41" alt="OWASP ZAP"/> <img src="https://img.shields.io/badge/Nikto-0d1117?style=for-the-badge" alt="Nikto"/> <img src="https://img.shields.io/badge/Gobuster-0d1117?style=for-the-badge" alt="Gobuster"/> <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=00ff41" alt="Wireshark"/> <img src="https://img.shields.io/badge/Hydra-0d1117?style=for-the-badge" alt="Hydra"/> <img src="https://img.shields.io/badge/John_the_Ripper-0d1117?style=for-the-badge" alt="John the Ripper"/> <img src="https://img.shields.io/badge/TryHackMe-0d1117?style=for-the-badge&logo=tryhackme&logoColor=00ff41" alt="TryHackMe"/>
+
+**Desarrollo**<br>
 <img src="https://img.shields.io/badge/Flutter-0d1117?style=for-the-badge&logo=flutter&logoColor=00ff41" alt="Flutter"/> <img src="https://img.shields.io/badge/Dart-0d1117?style=for-the-badge&logo=dart&logoColor=00ff41" alt="Dart"/> <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00ff41" alt="JavaScript"/> <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=00ff41" alt="HTML5"/> <img src="https://img.shields.io/badge/C%2B%2B-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00ff41" alt="C++"/> <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00ff41" alt="Python"/> <img src="https://img.shields.io/badge/Qiskit-0d1117?style=for-the-badge&logo=qiskit&logoColor=00ff41" alt="Qiskit"/> <img src="https://img.shields.io/badge/Firebase-0d1117?style=for-the-badge&logo=firebase&logoColor=00ff41" alt="Firebase"/> <img src="https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=00ff41" alt="Supabase"/> <img src="https://img.shields.io/badge/Three.js-0d1117?style=for-the-badge&logo=threedotjs&logoColor=00ff41" alt="Three.js"/> <img src="https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=00ff41" alt="Vercel"/> <img src="https://img.shields.io/badge/ESP32-0d1117?style=for-the-badge&logo=espressif&logoColor=00ff41" alt="ESP32"/> <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=00ff41" alt="Linux"/> <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00ff41" alt="Git"/>
-</p>
+</details>
 
-## `〉git log --graph`
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+### `〉git log --graph`
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FabricioRCP/FabricioRCP/output/snake-dark.svg"/>
