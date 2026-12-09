@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="28" viewBox="0 0 900 28">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00ff41" stop-opacity="0"/><stop offset=".5" stop-color="#00ff41"/><stop offset="1" stop-color="#00ff41" stop-opacity="0"/></linearGradient>
+<linearGradient id="base" x1="0" x2="1"><stop offset="0" stop-color="#00ff41" stop-opacity="0"/><stop offset=".5" stop-color="#00ff41" stop-opacity=".35"/><stop offset="1" stop-color="#00ff41" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="900" height="28"/></clipPath></defs>
+<style>.mv{animation:mv 4s ease-in-out infinite}@keyframes mv{from{transform:translateX(-260px)}to{transform:translateX(900px)}}
+.nd{animation:nd 2s ease-in-out infinite}@keyframes nd{50%{opacity:.35}}</style>
+<rect x="0" y="13" width="900" height="1.5" fill="url(#base)"/>
+<g clip-path="url(#c)"><rect class="mv" x="0" y="12" width="260" height="3" fill="url(#g)"/></g>
+<g transform="rotate(45 450 14)"><rect x="445" y="9" width="10" height="10" fill="#0d1117" stroke="#00ff41" stroke-width="1.5"/><rect class="nd" x="448" y="12" width="4" height="4" fill="#00ff41"/></g>
+</svg>
