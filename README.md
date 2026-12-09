@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/fabricio-ricapa/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff41" alt="LinkedIn"/></a>
-  <img src="https://img.shields.io/badge/CSH_UTEC-Cyber_Security_Hub-0d1117?style=for-the-badge&logo=hackthebox&logoColor=00ff41&labelColor=0d1117&color=00ff41" alt="CSH UTEC"/>
-  <img src="https://img.shields.io/badge/Lima-Perú-0d1117?style=for-the-badge&logo=googlemaps&logoColor=00ff41&labelColor=0d1117&color=161b22" alt="Lima, Perú"/>
+  <a href="https://www.instagram.com/fabricio_rcp/"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=00ff41" alt="Instagram"/></a>
+  <a href="https://csh.org.pe/"><img src="https://img.shields.io/badge/CSH-Cyber_Security_Hub-0d1117?style=for-the-badge&logo=hackthebox&logoColor=00ff41&labelColor=0d1117&color=00ff41" alt="CSH — Cyber Security Hub"/></a>
   <img src="https://komarev.com/ghpvc/?username=FabricioRCP&style=for-the-badge&color=00ff41&label=VISITAS" alt="Visitas"/>
 </p>
 
@@ -14,11 +14,11 @@
 ```yaml
 nombre:      Fabricio Ricapa
 rol:         Estudiante de Ciberseguridad
-carrera:     Sistemas de Información y Ciberseguridad — UTEC (Lima, Perú)
-comunidad:   CSH UTEC · Cyber Security Hub
+carrera:     Ciberseguridad — UTEC
+comunidad:   Integrante de CSH · Cyber Security Hub (csh.org.pe)
 enfoque:     [seguridad ofensiva, CTFs, desarrollo seguro, computación cuántica]
-construyo:   apps Flutter y web que resuelven problemas reales del Perú
-lema:        "Aprender a atacar para saber defender"
+construyo:   apps Flutter y web que resuelven problemas reales
+lema:        "Autodidacta: si no lo sé, lo aprendo."
 ```
 
 ## `〉cat logros.log`
@@ -26,7 +26,7 @@ lema:        "Aprender a atacar para saber defender"
 | | Logro |
 |:-:|---|
 | 🥇 | **1er lugar, track Algoritmos y Aplicaciones — IBM Quantum Hackathon 2026 (Qiskit Fall Fest)** con *Quantum Action*: **Q-Niño**, prototipo cuántico sobre El Niño en Perú (Grover Adaptive Search + Qiskit) |
-| 🎤 | **Expositor en la C3 Conf 2026** (INICTEL-UNI), village de CSH UTEC: interferencia RF en 2.4 GHz con ESP32 |
+| 🎤 | **Expositor en la C3 Conf 2026** (INICTEL-UNI), village de [CSH](https://csh.org.pe/): interferencia RF en 2.4 GHz con ESP32 |
 | 🚩 | **IBM Quantum CTF 2026** (QPeru · IEEE CS PUCP), CTF tipo Jeopardy |
 | 🚀 | **AgroLink** seleccionado para **Demo Mode 2026** de UTEC |
 | 📱 | **SILFY** publicada en Google Play: turismo sostenible en San Ignacio, Cajamarca |
