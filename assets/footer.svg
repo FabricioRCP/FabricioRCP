@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="80" viewBox="0 0 900 80" font-family="'Fira Code','JetBrains Mono',Consolas,'DejaVu Sans Mono','Courier New',monospace">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00ff41" stop-opacity="0"/><stop offset=".5" stop-color="#00ff41"/><stop offset="1" stop-color="#00ff41" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="0" y="0" width="900" height="80" rx="10"/></clipPath>
+</defs>
+<style>
+.mv{animation:mv 3.5s ease-in-out infinite}@keyframes mv{from{transform:translateX(-300px)}to{transform:translateX(900px)}}
+.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+</style>
+<rect x="0.5" y="0.5" width="899" height="79" rx="10" fill="#0d1117" stroke="#00ff41" stroke-opacity=".3"/>
+<g clip-path="url(#c)"><rect class="mv" x="0" y="0" width="300" height="2" fill="url(#g)"/></g>
+<text x="159.5" y="52" font-size="15" textLength="567.0" lengthAdjust="spacingAndGlyphs" xml:space="preserve"><tspan fill="#00ff41">fabricio@kali:~$</tspan><tspan fill="#e6edf3"> exit</tspan><tspan fill="#8b949e">  # conexión cerrada · gracias por visitar</tspan></text>
+<rect class="cur" x="731.5" y="40" width="9" height="16" fill="#00ff41"/>
+</svg>
