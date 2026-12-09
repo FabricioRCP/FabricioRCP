@@ -26,8 +26,6 @@ lema:        "Autodidacta: si no lo sé, lo aprendo."
 | | Logro |
 |:-:|---|
 | 🥇 | **1er lugar, track Algoritmos y Aplicaciones — IBM Quantum Hackathon 2026 (Qiskit Fall Fest)** con *Quantum Action*: **Q-Niño**, prototipo cuántico sobre El Niño en Perú (Grover Adaptive Search + Qiskit) |
-| 🎤 | **Expositor en la C3 Conf 2026** (INICTEL-UNI), village de [CSH](https://csh.org.pe/): interferencia RF en 2.4 GHz con ESP32 |
-| 🚩 | **IBM Quantum CTF 2026** (QPeru · IEEE CS PUCP), CTF tipo Jeopardy |
 | 🚀 | **AgroLink** seleccionado para **Demo Mode 2026** de UTEC |
 | 📱 | **SILFY** publicada en Google Play: turismo sostenible en San Ignacio, Cajamarca |
 
